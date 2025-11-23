@@ -1,0 +1,12 @@
+[Core]
+Name = post_age_warning
+Module = post_age_warning
+
+[Nikola]
+PluginCategory = LateTask
+
+[Documentation]
+Author = Andreas Madsack
+Version = 0.1
+Website = https://github.com/mfa/nikola-post-age-warning
+Description = Displays a warning on blog posts older than a configurable age threshold
