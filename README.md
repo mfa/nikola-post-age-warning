@@ -3,6 +3,9 @@
 Shows a warning on blog posts older than a configurable age threshold.
 The age is calculated dynamically in JavaScript, staying accurate on static sites.
 
+Blog post about this plugin: https://madflex.de/simple-nikola-plugin/
+
+
 ## Installation
 
 1. Copy this plugin directory to `plugins/post_age_warning/`
